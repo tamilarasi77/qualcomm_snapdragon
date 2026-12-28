@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Qualcomm Snapdragon AI Lab
 
 Week 1 learning activities and baseline results for the Qualcomm Snapdragon AI Lab Build & Present Challenge 2026.
@@ -40,3 +41,6 @@ Screenshots of completed activities and program outputs are available in the scr
 
 ## Repository Purpose
 This repository documents Week 1 learning activities, baseline assessment results, practical exercises and supporting evidence for the Qualcomm Snapdragon AI Lab challenge.
+=======
+# qualcomm_snapdragon
+>>>>>>> 460adc5451205680ab9e3def1892d59c8dc6a59a
